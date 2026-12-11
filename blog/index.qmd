@@ -1,0 +1,12 @@
+---
+title: "Blog"
+description: "Learning log, reflections and write-ups."
+listing:
+  contents: "**/*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+page-layout: full
+toc: false
+---

@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "*.ipynb"
+    - "!templates/"
+    - "!README.md"
+
+# Chỉ chạy lại code khi file nguồn thay đổi; kết quả lưu trong _freeze/ (cần commit)
+execute:
+  freeze: auto
+
+lang: en
+
+website:
+  title: "My AI Journey"
+  description: "Notes, exercises and projects from my journey learning AI."
+  site-url: https://phongnd2802.github.io/my-ai-journey/
+  repo-url: https://github.com/phongnd2802/my-ai-journey
+  repo-actions: [source, issue]
+  page-navigation: true
+  search: true
+  navbar:
+    left:
+      - href: notes/index.qmd
+        text: Notes
+      - href: exercises/index.qmd
+        text: Exercises
+      - href: projects/index.qmd
+        text: Projects
+      - href: blog/index.qmd
+        text: Blog
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/phongnd2802/my-ai-journey
+      - icon: rss
+        href: blog/index.xml
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-fold: false
+    html-math-method: katex
+    highlight-style: github

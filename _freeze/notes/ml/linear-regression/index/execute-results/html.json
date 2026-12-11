@@ -1,0 +1,12 @@
+{
+  "hash": "0ab093ec991c4a5fe54e614d6aaeeb7a",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Linear Regression\"\ndescription: \"Fitting a straight line to data by minimising squared error.\"\ndate: \"2026-12-12\"\ncategories: [ml, regression]\n---\n\n## Key ideas\n\n- Linear regression models the target as a weighted sum of the features: $\\hat{y} = w x + b$.\n- We choose $w$ and $b$ to minimise the **mean squared error** (MSE):\n\n$$\n\\text{MSE} = \\frac{1}{n} \\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2\n$$\n\n## Code\n\nWe generate noisy data from the line $y = 3x + 2$ and check whether the model recovers it.\n\n::: {#43eb1bb0 .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom sklearn.linear_model import LinearRegression\n\nrng = np.random.default_rng(42)\nx = rng.uniform(0, 10, size=(100, 1))\ny = 3 * x[:, 0] + 2 + rng.normal(0, 2, size=100)\n\nmodel = LinearRegression().fit(x, y)\nprint(f\"w = {model.coef_[0]:.2f}, b = {model.intercept_:.2f}\")\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nw = 3.02, b = 1.90\n```\n:::\n:::\n\n\n::: {#cell-fig-fit .cell execution_count=2}\n``` {.python .cell-code}\nxs = np.linspace(0, 10, 100).reshape(-1, 1)\nplt.scatter(x, y, s=12, alpha=0.6, label=\"data\")\nplt.plot(xs, model.predict(xs), color=\"C1\", label=\"fitted line\")\nplt.xlabel(\"x\")\nplt.ylabel(\"y\")\nplt.legend()\nplt.show()\n```\n\n::: {.cell-output .cell-output-display}\n![Data points and the fitted line.](index_files/figure-html/fig-fit-output-1.png){#fig-fit width=585 height=430}\n:::\n:::\n\n\nThe learned weights are close to the true values $w = 3$, $b = 2$.\n\n::: {.callout-note .vi-summary collapse=\"true\" title=\"🇻🇳 Tóm tắt tiếng Việt\"}\nHồi quy tuyến tính dự đoán $y$ bằng tổng có trọng số của các đặc trưng. Ta tìm $w$, $b$ sao cho sai số bình phương trung bình (MSE) nhỏ nhất. Với dữ liệu sinh từ $y = 3x + 2$ cộng nhiễu, mô hình tìm lại được hệ số rất gần giá trị thật.\n:::\n\n## Vocabulary\n\n| English | Tiếng Việt |\n|---|---|\n| feature | đặc trưng |\n| target | biến mục tiêu |\n| weight / intercept | trọng số / hệ số chặn |\n| mean squared error | sai số bình phương trung bình |\n| to fit a model | huấn luyện (khớp) mô hình |\n\n## References\n\n- scikit-learn docs: `LinearRegression`\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

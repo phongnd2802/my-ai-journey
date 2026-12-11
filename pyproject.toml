@@ -1,0 +1,33 @@
+[project]
+name = "my-ai-journey"
+version = "0.1.0"
+description = "My AI learning journey: notes, exercises and projects"
+readme = "README.md"
+authors = [
+    { name = "Phong Nguyen Duy", email = "duyphong02802@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.20.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.66.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+# PyTorch: dùng bản CPU (máy không có GPU NVIDIA)
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }

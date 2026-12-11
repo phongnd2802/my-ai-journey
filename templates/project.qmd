@@ -1,0 +1,21 @@
+---
+title: "{{TITLE}}"
+description: "What this project does, in one sentence."
+date: "{{DATE}}"
+categories: [{{CATEGORY}}]
+---
+
+## Goal
+
+## Data
+
+Put raw data in `data/` (not committed to git).
+
+## Approach
+
+## Results
+
+## Next steps
+
+::: {.callout-note .vi-summary collapse="true" title="🇻🇳 Tóm tắt tiếng Việt"}
+:::

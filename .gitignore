@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Quarto output (site được build trên CI; _freeze/ thì CẦN commit)
+/_site/
+
+# Secrets
+.env
+
+# Dữ liệu lớn, không đưa lên git
+/data/*
+!/data/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/

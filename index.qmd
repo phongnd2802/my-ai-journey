@@ -1,0 +1,37 @@
+---
+title: "My AI Journey"
+subtitle: "Learning AI in public: notes, exercises and projects"
+page-layout: full
+toc: false
+listing:
+  id: recent
+  contents:
+    - "notes/*/**/*.qmd"
+    - "exercises/*/**/*.qmd"
+    - "projects/*/**/*.qmd"
+    - "blog/*/**/*.qmd"
+  sort: "date desc"
+  type: table
+  max-items: 10
+  fields: [date, title, categories]
+  sort-ui: false
+  filter-ui: false
+---
+
+Welcome! This site is where I take notes, run code and solve exercises while learning AI.
+I write mainly in English to practise, with Vietnamese summaries where they help.
+
+*Chào mừng! Đây là nơi mình ghi chú, chạy code và làm bài tập trong hành trình học AI. Mình viết chủ yếu bằng tiếng Anh để luyện, kèm tóm tắt tiếng Việt khi cần.*
+
+## Roadmap
+
+- [ ] Math foundations: linear algebra, calculus, probability
+- [ ] Python for data: NumPy, pandas, Matplotlib
+- [ ] Classical machine learning (scikit-learn)
+- [ ] Deep learning (PyTorch)
+- [ ] Large language models and building with LLM APIs
+
+## Recently updated
+
+::: {#recent}
+:::

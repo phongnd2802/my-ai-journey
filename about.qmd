@@ -1,0 +1,13 @@
+---
+title: "About"
+about:
+  template: solana
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/phongnd2802
+---
+
+Hi, I'm Phong. I'm learning AI and documenting the journey here.
+
+*Mình là Phong, đang học AI và ghi lại hành trình ở đây.*

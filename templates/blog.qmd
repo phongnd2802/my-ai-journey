@@ -1,0 +1,16 @@
+---
+title: "{{TITLE}}"
+date: "{{DATE}}"
+categories: [{{CATEGORY}}]
+---
+
+What did I learn today? What was hard?
+
+::: {.callout-note .vi-summary collapse="true" title="🇻🇳 Tóm tắt tiếng Việt"}
+:::
+
+## Vocabulary
+
+| English | Tiếng Việt |
+|---|---|
+|  |  |

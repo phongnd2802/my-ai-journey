@@ -1,0 +1,24 @@
+---
+title: "{{TITLE}}"
+description: "Source: course or book, chapter or lesson."
+date: "{{DATE}}"
+categories: [{{CATEGORY}}]
+---
+
+## Problem
+
+Restate the problem in English.
+
+## Solution
+
+```{python}
+
+```
+
+## What I learned
+
+- 
+
+::: {.callout-note .vi-summary collapse="true" title="🇻🇳 Ghi chú tiếng Việt"}
+Chỗ nào còn chưa hiểu, chỗ nào sai lúc đầu.
+:::

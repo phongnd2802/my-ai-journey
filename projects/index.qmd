@@ -1,0 +1,14 @@
+---
+title: "Projects"
+description: "Larger hands-on projects."
+listing:
+  contents:
+    - "**/*.qmd"
+    - "**/*.ipynb"
+  sort: "date desc"
+  type: grid
+  categories: true
+  fields: [date, title, description, categories]
+page-layout: full
+toc: false
+---

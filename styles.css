@@ -1,0 +1,4 @@
+/* Khung tóm tắt tiếng Việt trong các note */
+.callout.vi-summary {
+  border-left-color: #da251d;
+}

@@ -1,0 +1,14 @@
+---
+title: "Notes"
+description: "Theory notes, organised by topic (math, ml, dl, llm)."
+listing:
+  contents:
+    - "**/*.qmd"
+    - "**/*.ipynb"
+  sort: "date desc"
+  type: table
+  categories: true
+  fields: [date, title, description, categories]
+page-layout: full
+toc: false
+---

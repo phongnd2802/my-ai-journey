@@ -1,0 +1,34 @@
+---
+title: "{{TITLE}}"
+description: "One sentence on what this note covers."
+date: "{{DATE}}"
+categories: [{{CATEGORY}}]
+---
+
+## Key ideas
+
+- 
+
+## Explanation
+
+Write it in your own words, in English.
+
+## Code
+
+```{python}
+import numpy as np
+```
+
+::: {.callout-note .vi-summary collapse="true" title="🇻🇳 Tóm tắt tiếng Việt"}
+Tóm tắt ngắn bằng tiếng Việt để chắc là mình thật sự hiểu.
+:::
+
+## Vocabulary
+
+| English | Tiếng Việt |
+|---|---|
+|  |  |
+
+## References
+
+- 

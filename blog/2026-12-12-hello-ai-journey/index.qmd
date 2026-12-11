@@ -1,0 +1,19 @@
+---
+title: "Hello, AI journey"
+date: "2026-12-12"
+categories: [log]
+---
+
+Today I set up this repository as my learning space for AI.
+My plan is simple: learn a little every day, write down what I understand, and practise with code.
+
+::: {.callout-note .vi-summary collapse="true" title="🇻🇳 Tóm tắt tiếng Việt"}
+Hôm nay mình dựng repo này làm nơi học AI. Kế hoạch: học mỗi ngày một ít, ghi lại những gì hiểu được và luyện bằng code.
+:::
+
+## Vocabulary
+
+| English | Tiếng Việt |
+|---|---|
+| learning space | không gian học tập |
+| to practise | luyện tập |
